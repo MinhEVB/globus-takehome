@@ -1,0 +1,49 @@
+Vishnu Kolal
+	
+Attachments3:01 PM (2 minutes ago)
+	
+	
+to me, Stephen
+
+Hi Minh,
+
+ 
+
+Thanks for taking the time to interview for Globus!
+
+ 
+
+As discussed, if you're up for it, please complete the attached coding challenge.
+
+You may complete the challenge in one of these languages: C, C++ or Rust. Please pick whatever you're most comfortable in.
+
+ 
+
+If you have any questions, don't be afraid to ask. I will try to get back to you as fast as possible.
+
+In the event that I don’t respond within 5min, please make any assumptions you need to and document them.
+
+(I’m currently abroad in a different time zone)
+
+ 
+
+You are allowed to use AI tools to assist you in the completion of this challenge with 2 conditions:
+
+    Emphasis on *assist*: You must drive the ultimate design, decision making, and architecture of your submission.
+    The AI tool is to help speed up the implementation of your design only; Not to do the heavy lifting of the design itself.
+    Document all your interactions: If you use AI, you must clearly document all your interactions. We want them in 2 documents:
+        Interaction summary in this exact format: Your exact prompt, followed by a summary of what you took away from AI’s response to your prompt - in your own words - and your thoughts leading to your next prompt. Then your exact next prompt, and so on.
+        We expect you to maintain this document live as you work through the task rather than preparing it at the end.
+        Raw data: A full dump of your interactions with AI as they were in the chat windows/terminals.
+
+ 
+
+You have until 3h after receiving this email to make your final commit and send the link to the repository.
+
+If you decide not to use AI, please let me know within the first few min of you receiving this email so I can adjust your deadline.
+
+Let me know if you have any scheduling issues that would prevent you from completing the challenge.
+
+
+Good luck!
+Vishnu Kolal

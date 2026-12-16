@@ -1,0 +1,17 @@
+# C/C++ builds
+build/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.out
+
+# Rust builds
+target/
+
+# Editors and OS
+.vscode/
+.idea/
+.cache/
+*.swp
+.DS_Store
